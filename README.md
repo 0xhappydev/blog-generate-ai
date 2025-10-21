@@ -34,10 +34,6 @@ Writora AI is a powerful tool that transforms your video or audio content into a
 - [Biome](https://biomejs.dev/)
 - [Husky](https://typicode.github.io/husky/)
 
-## Feature Requests
-
-To request a feature open a [GitHub issue](https://github.com/anayatkhan1/Writora-AI/issues).
-
  ## Contribution Guidelines
 
 Thank you for considering contributing to our AI-powered blog generator project! Please follow these guidelines to ensure smooth collaboration:
@@ -103,10 +99,4 @@ NEXT_PUBLIC_APP_NAME=Writora
 
 ```
 You can set these environment variables by creating a `.env.local or .env` file in the root directory of the project and adding the variables with their respective values:
-
-## 📜 License
-This project is licensed under the MIT License. See the [LICENSE](https://github.com/anayatkhan1/Writora-AI/blob/main/LICENSE) file for details.
-
 ---
-
-Built with ❤️ by [Anayat](https://anayat.xyz)
